@@ -1,0 +1,11 @@
+{
+  "ntrip_host": "truertk.pointonenav.com",
+  "ntrip_port": 2101,
+  "ntrip_mountpoint": "AUTO",
+  "ntrip_user": "23gx5fsxtp",
+  "ntrip_password": "c849kh9dre",
+  "serial_port": "/dev/ttyUSB0",
+  "serial_baud": 115200,
+  "tcp_port": 5000,
+  "gga_interval_sec": 10
+}
