@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ece148_control</name>
+  <version>0.1.0</version>
+  <description>Arbitrate GPS navigation and person-approach requests for Donkeycar.</description>
+  <maintainer email="student@example.com">ECE-148 project team</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>ece148_interfaces</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
