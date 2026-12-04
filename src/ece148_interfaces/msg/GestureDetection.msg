@@ -1,0 +1,6 @@
+std_msgs/Header header
+string label
+float32 confidence
+bool has_hand_position
+float32 hand_center_x_normalized
+float32 hand_center_y_normalized

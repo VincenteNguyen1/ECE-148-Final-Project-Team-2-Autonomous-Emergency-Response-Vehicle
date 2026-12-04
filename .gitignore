@@ -1,0 +1,21 @@
+# ROS 2 build products
+build/
+install/
+log/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local credentials and private machine settings
+.env
+.env.*
+!.env.example
+GPSCAR/myconfig.py
+ntrip-example/config.json
+
+# Trained model weights and local datasets (share separately when appropriate)
+*.pt
+*.onnx
